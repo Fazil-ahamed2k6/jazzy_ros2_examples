@@ -1,11 +1,10 @@
-# ROS 2 Fundamentals Examples
+# ROS 2 Publisher-Subscriber Communication System
 
-This package contains examples demonstrating fundamental ROS 2 concepts.
+This package contains examples demonstrating fundamental ROS 2 concepts and communication using Pub-Sub model.
 
 ## Description
 
-This package includes minimalist ROS 2 code to demonstrate important ROS 2 concepts and patterns.
-- Following ROS 2 Python style guidelines.
+This project demonstrates communication between ROS 2 nodes using Python (rclpy). A publisher node periodically sends messages to a topic, while a subscriber node receives and displays them in real time. The project introduces core ROS 2 concepts such as nodes, topics, publishers, subscribers, and message passing, providing a foundation for developing distributed robotic applications.
 
 ## Prerequisites
 
@@ -14,5 +13,4 @@ This package includes minimalist ROS 2 code to demonstrate important ROS 2 conce
 - Created a ROS 2 workspace (`ros2_ws`)
 
 ## Author
-
-Addison Sears-Collins
+Mohamed Fazil K
